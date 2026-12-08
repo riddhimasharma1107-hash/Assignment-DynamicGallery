@@ -24,7 +24,38 @@
         img{
             width:100%;
         }
-        
+        /* Mobile phone layout */
+@media screen and (max-width: 600px) {
+
+    .con {
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .box {
+        width: 50%;
+        flex: 50%;
+        height: auto;
+    }
+    img {
+        width: 100%;
+        height: auto;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+    @media screen and (max-width: 400px) {
+
+    .box {
+        width: 100%;
+        flex: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+ }
     </style>
 </head>
 <body>
@@ -53,10 +84,8 @@
             <img src="img1.PNG" alt="">
             <img src="img3 (3).PNG"alt="">
             <img src="img2.PNG" alt="">
-        </div>
-        
+        </div>   
     </div>
-   
 </body>
 </html>
 
